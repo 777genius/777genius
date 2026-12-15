@@ -346,6 +346,9 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original-wor
 - [LintAI](https://github.com/777genius/lintai) - Offline-first security linter for AI skills, MCP configurations, plugins and agent instructions.
 - [ProxyKit](https://github.com/777genius/proxykit) - Embeddable Go toolkit for reverse and forward proxies, CONNECT tunnels and WebSockets.
 - [Get Modular](https://github.com/agent-teams-ai/get-modular) - Deterministic TypeScript module composition with explicit capabilities and immutable plans.
+- [Live Module Updates](https://github.com/agent-teams-ai/live-module-updates) - Controlled live replacement of application modules and plugins while work continues.
+- [Extension Foundation](https://github.com/agent-teams-ai/extension-foundation) - Shared extension contracts, lifecycle primitives, distribution and conformance tooling.
+- [Sync Foundation](https://github.com/agent-teams-ai/sync-foundation) - Offline-first synchronization with portable command settlement and optional PowerSync integration.
 - [Engineering Foundation](https://github.com/agent-teams-ai/engineering-foundation) - Versioned engineering policies, shared tooling and conformance checks for projects.
 - [Flutter Network Debugger](https://github.com/cherrypick-agency/flutter_network_debugger) - Proxy debugger for HTTP and WebSocket traffic, with Flutter integration and OS-wide inspection.
 - [Synchronize Cache](https://github.com/cherrypick-agency/synchronize_cache) - Offline-first Flutter/Drift data sync with push/pull, conflict resolution and automatic merging.
