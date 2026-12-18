@@ -1,5 +1,14 @@
 <h1 align="center">Hi 👋, I'm Iliya</h1>
 
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="https://universal-agent-plugins.com/#demo"><img src="https://raw.githubusercontent.com/777genius/universal-agent-plugins/main/assets/readme/demo-preview.webp" alt="Watch Universal Agent Plugins demo" width="320"></a><br><a href="https://universal-agent-plugins.com/#demo"><b>Universal Agent Plugins</b><br>Plugins for your AI coding agents</a></td>
+    <td align="center" width="33%"><a href="https://reviewrouter.org/"><img src="https://raw.githubusercontent.com/777genius/review-router-ai/main/assets/readme-video-preview.svg" alt="Watch Review Router AI demo" width="320"></a><br><a href="https://reviewrouter.org/"><b>Review Router AI</b><br>Self-hosted AI code reviews for GitHub</a></td>
+    <td align="center" width="33%"><a href="https://agentteams.live/"><img src="https://image.mux.com/XTe00IekIDsI01CCJvnxaUgsDAFcDVGmniUJAHSrFsd6I/thumbnail.webp?time=2.5&amp;width=900&amp;fit_mode=preserve" alt="Watch Agent Teams AI demo" width="320"></a><br><a href="https://agentteams.live/"><b>Agent Teams AI</b><br>Desktop app for AI agent teams</a></td>
+  </tr>
+</table>
+
+
 <!-- <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/75444e17-bb81-41fe-a2c4-6886b0cdb657" /> -->
 
 <!--
