@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td align="center" width="33%"><a href="https://agentteams.live/"><img src="https://image.mux.com/XTe00IekIDsI01CCJvnxaUgsDAFcDVGmniUJAHSrFsd6I/thumbnail.webp?time=2.5&amp;width=900&amp;fit_mode=preserve" alt="Watch Agent Teams AI demo" width="320"></a><br><a href="https://agentteams.live/"><b>Agent Teams AI</b></a><br>You're the boss. Set a goal, organize AI agents into teams</td>
-    <td align="center" width="33%"><a href="https://universal-agent-plugins.com/"><img src="https://raw.githubusercontent.com/777genius/universal-agent-plugins/main/assets/readme-banner.svg" alt="Watch Universal Agent Plugins demo" width="320"></a><br><a href="https://universal-agent-plugins.com/#demo"><b>Universal Agent Plugins</b></a><br>Install MCPs and skills across all your agents</td>
+    <td align="center" width="33%"><a href="https://universal-agent-plugins.com/"><img src="https://raw.githubusercontent.com/777genius/universal-agent-plugins/main/assets/readme-banner.svg" alt="Watch Universal Agent Plugins demo" width="320"></a><br><a href="https://universal-agent-plugins.com/"><b>Universal Agent Plugins</b></a><br>Install MCPs and skills across all your agents</td>
     <td align="center" width="33%"><a href="https://reviewrouter.org/"><img src="https://raw.githubusercontent.com/777genius/review-router-ai/main/apps/web/public/landing/usage.webp" alt="Watch Review Router AI demo" width="320"></a><br><a href="https://reviewrouter.org/"><b>Review Router AI</b></a><br>9.5x faster reviews. 14.7x fewer tokens; Dashboard.</td>
   </tr>
 </table>
